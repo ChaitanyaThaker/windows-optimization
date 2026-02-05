@@ -6,8 +6,6 @@ This repo contains scripts to optimize Windows:
   - Option 1: Run basic safe optimizations only.
   - Option 2: Run Chris Titus Tech WinUtil (debloater, via `irm "https://christitus.com/win" | iex`)
   - Option 3: Run WinHance (debloater, via `irm "https://get.winhance.net" | iex`)
-- **windows-optimization-safe.ps1**: Safer, backup-focused optimization script with logging and dry-run support.
-- **windows-optimization-original.ps1**: Original fast-optimization script (archival copy).
 
 Instructions:
 1. Clone the repo or create files in the repository.
